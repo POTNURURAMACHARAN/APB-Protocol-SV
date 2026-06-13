@@ -1,0 +1,9 @@
+*.vcd
+*.log
+*.out
+*.o
+dump.vcd
+simv
+csrc/
+work/
+*.wlf
